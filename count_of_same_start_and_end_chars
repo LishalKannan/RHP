@@ -1,0 +1,19 @@
+import java.io.*;
+import java.util.*;
+
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.next();
+
+        int[] cnt=new int[128];
+        int ans=0;
+
+        for(char c:s.toCharArray()){
+            ans+=cnt[c];
+            cnt[c]++;
+        }
+
+        System.out.println(ans);
+    }
+}
